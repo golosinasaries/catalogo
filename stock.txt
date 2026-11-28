@@ -107,7 +107,13 @@
         "precio": 1000,
         "categoria": "Cotillón"
     },
-      {
+    {
+        "nombre": "Mini Luz LED Decorativa 1,4 cm (Multicolor)",
+        "imagen": "img/miniluz.webp",
+        "precio": 900,
+        "categoria": "Cotillón"
+    },
+    {
     "nombre": "Globo Metalizado Santa en Trineo Feliz Navidad 45 cm.",
     "imagen": "img/santa2.webp",
     "precio": 900,
