@@ -1494,7 +1494,9 @@ function agregarAlCarrito(producto) {
 
 function obtenerMinimoCompra(cp) {
   const codigo = String(cp || "").trim();
-  return codigo.startsWith("7600") ? 50000 : MINIMO_COMPRA;
+  return codigo.startsWith("7600") || codigo.startsWith("7607")
+    ? 50000
+    : MINIMO_COMPRA;
 }
 
 function calcularCostoEnvio(cp) {
