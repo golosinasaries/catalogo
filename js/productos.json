@@ -277,12 +277,6 @@
         "categoria": "Alcancias"
     },
     {
-        "nombre": "Gomitas Frutillas (30u)",
-        "imagen": "img/frutilla.webp",
-        "precio": 9400,
-        "categoria": "Gomitas blandas"
-    },
-    {
         "nombre": "Gomitas Gatitos (30u)",
         "imagen": "img/gatito.webp",
         "precio": 9400,

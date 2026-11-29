@@ -114,6 +114,12 @@
         "categoria": "Cotillón"
     },
     {
+        "nombre": "Gomitas Frutillas (30u)",
+        "imagen": "img/frutilla.webp",
+        "precio": 9400,
+        "categoria": "Gomitas blandas"
+    },
+    {
     "nombre": "Globo Metalizado Santa en Trineo Feliz Navidad 45 cm.",
     "imagen": "img/santa2.webp",
     "precio": 900,
