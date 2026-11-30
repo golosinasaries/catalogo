@@ -113,6 +113,18 @@
         "precio": 900,
         "categoria": "Cotillón"
     },
+     {
+        "nombre": "Chupetines Frutillas (30u)",
+        "imagen": "img/chupetinfrutilla1.webp",
+        "precio": 10900,
+        "categoria": "Chupetines"
+    },
+     {
+        "nombre": "Gomitas Gallito (30u)",
+        "imagen": "img/gallina.webp",
+        "precio": 9400,
+        "categoria": "Gomitas blandas"
+    },
     {
         "nombre": "Gomitas Frutillas (30u)",
         "imagen": "img/frutilla.webp",

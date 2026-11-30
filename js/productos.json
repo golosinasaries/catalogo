@@ -120,12 +120,6 @@
         "categoria": "Chupetines"
     },
     {
-        "nombre": "Chupetines Frutillas (30u)",
-        "imagen": "img/chupetinfrutilla1.webp",
-        "precio": 10900,
-        "categoria": "Chupetines"
-    },
-    {
         "nombre": "Chupetines Silbato 📣 Simpsons (20u)",
         "imagen": "img/silbato.webp",
         "precio": 10800,
@@ -232,12 +226,6 @@
         "imagen": "img/latas.webp",
         "precio": 14900,
         "categoria": "Chicles"
-    },
-    {
-        "nombre": "Gomitas Gallito (30u)",
-        "imagen": "img/gallina.webp",
-        "precio": 9400,
-        "categoria": "Gomitas blandas"
     },
     {
         "nombre": "Gomitas de Boca nuevo (30u)",
