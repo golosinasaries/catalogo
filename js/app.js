@@ -9,11 +9,11 @@ const WHATSAPP = "542236010443";
 const MINIMO_COMPRA = 10000;
 const ENVIO_GRATIS_DESDE = 120000;
 
-const REGALO_DESDE = 50000;
-const REGALO_NOMBRE = "Chicles Rellenos TNT Súper Ácido (40u)";
-const REGALO_IMAGEN = "img/tntrellenos.webp"
+const REGALO_DESDE = 80000;
+const REGALO_NOMBRE = "Botellitas con chicles (30u)";
+const REGALO_IMAGEN = "img/30botellas.webp"
 
-const PROMOS_ACTIVAS = ["envio"];
+const PROMOS_ACTIVAS = ["envio", "regalo"];
 
 
 const STOCK_PRODUCTOS = {
