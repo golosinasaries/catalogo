@@ -125,6 +125,12 @@
         "precio": 9400,
         "categoria": "Gomitas blandas"
     },
+     {
+        "nombre": "Obleas 5 capas Frutilla Nevares 80g (Pack x6 unidades)",
+        "imagen": "img/nevaresfrutilla.png",
+        "precio": 5880,
+        "categoria": "Galletitas"
+    },
     {
         "nombre": "Gomitas Frutillas (30u)",
         "imagen": "img/frutilla.webp",
