@@ -13,7 +13,7 @@ const REGALO_DESDE = 80000;
 const REGALO_NOMBRE = "Botellitas con chicles (30u)";
 const REGALO_IMAGEN = "img/30botellas.webp"
 
-const PROMOS_ACTIVAS = ["envio", "regalo"];
+const PROMOS_ACTIVAS = ["envio"];
 
 
 const STOCK_PRODUCTOS = {
