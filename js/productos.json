@@ -1,5 +1,11 @@
 ﻿[
     {
+        "nombre": "Jugo Naranju congelar en sachet 3 sabores surtidos x30",
+        "imagen": "img/naranju.webp",
+        "precio": 7500,
+        "categoria": "Otros"
+    },
+    {
         "nombre": "Chupetines Halloween (30u)",
         "imagen": "img/Halloween.webp",
         "precio": 10900,
