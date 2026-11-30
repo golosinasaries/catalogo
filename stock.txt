@@ -48,6 +48,12 @@
         "categoria": "Otros"
     },
     {
+        "nombre": "Chupetines Halloween 3 en 1 (30u)",
+        "imagen": "img/halloween3.webp",
+        "precio": 10900,
+        "categoria": "Chupetines"
+    },
+    {
         "nombre": "Pack x3 Spiner pelota antiestrés (CLASSIC OPACO)",
         "imagen": "img/spin.webp",
         "video": "img/videospiner_.mp4",

@@ -156,12 +156,6 @@
         "categoria": "Pastillas"
     },
     {
-        "nombre": "Chupetines Halloween 3 en 1 (30u)",
-        "imagen": "img/halloween3.webp",
-        "precio": 10900,
-        "categoria": "Chupetines"
-    },
-    {
         "nombre": "Chupetines Merlina (30u)",
         "imagen": "img/merlina4.webp",
         "precio": 12500,
@@ -658,121 +652,7 @@
         "categoria": "Navidad"
     },
     {
-        "nombre": "Combo Especial (12 productos)",
-        "imagen": "img/combo1.webp",
-        "precio": 99000,
-        "categoria": "Combos",
-        "totalAnterior": 107600,
-        "productosIncluidos": [
-            {
-                "nombre": "Gomitas RiCo Más 500g",
-                "precio": 6900
-            },
-            {
-                "nombre": "Chupetines con led Unicornio (30u)",
-                "precio": 12900
-            },
-            {
-                "nombre": "Chupetines Halloween 3 en 1 (30u)",
-                "precio": 10900
-            },
-            {
-                "nombre": "Gomitas Ojos (30u)",
-                "precio": 9400
-            },
-            {
-                "nombre": "Huevos Sorpresa Dinos (30u)",
-                "precio": 14500
-            },
-            {
-                "nombre": "Botellitas con chicles (30u)",
-                "precio": 12900
-            },
-            {
-                "nombre": "Chupetines Merlina (30u)",
-                "precio": 12500
-            },
-            {
-                "nombre": "Mielcitas Drink Candy (50u)",
-                "precio": 5500
-            },
-            {
-                "nombre": "Pastillitas Lucky (385 g)",
-                "precio": 5800
-            },
-            {
-                "nombre": "Chupetines Pelotitas (50u)",
-                "precio": 5500
-            },
-            {
-                "nombre": "Chicle Fierita Recargado - Menta (50u)",
-                "precio": 6900
-            },
-            {
-                "nombre": "Caramelos masticables Fierita Granjero (100u)",
-                "precio": 4500
-            }
-        ]
-    },
-    {
-        "nombre": "Combo 2 (12 productos)",
-        "imagen": "img/combo2.webp",
-        "precio": 99000,
-        "categoria": "Combos",
-        "totalAnterior": 111200,
-        "productosIncluidos": [
-            {
-                "nombre": "Chupetines con led Capibara (30u)",
-                "precio": 12900
-            },
-            {
-                "nombre": "Chupetines Halloween 3 en 1 (30u)",
-                "precio": 10900
-            },
-            {
-                "nombre": "Chupetines con Led Oreo (30u)",
-                "precio": 12900
-            },
-            {
-                "nombre": "Caramelos Super Acidos Lipo (454 g)",
-                "precio": 6300
-            },
-            {
-                "nombre": "Chupetines 2 in 1 (60u)",
-                "precio": 11900
-            },
-            {
-                "nombre": "Gomita Helado (30u)",
-                "precio": 10500
-            },
-            {
-                "nombre": "Pastillas Alka sabor Menta (12u)",
-                "precio": 6900
-            },
-            {
-                "nombre": "Pastillas D.R.F Sabor Menta (12u)",
-                "precio": 6200
-            },
-            {
-                "nombre": "Chicle Fierita Globo sabor Frutilla (95u)",
-                "precio": 7900
-            },
-            {
-                "nombre": "Chicles WhatsApp Selección Caja x20, 5 chicles cada uno",
-                "precio": 8500
-            },
-            {
-                "nombre": "Alcancí­a Pollito Rojo (con 12 gelatinas en su interior)",
-                "precio": 6900
-            },
-            {
-                "nombre": "Gomitas Frutillas (30u)",
-                "precio": 9400
-            }
-        ]
-    },
-    {
-        "nombre": "Combo 3 (12 productos)",
+        "nombre": "Combo (12 productos)",
         "imagen": "img/combo3.webp",
         "precio": 99000,
         "categoria": "Combos",
