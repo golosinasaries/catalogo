@@ -17,7 +17,6 @@ const PROMOS_ACTIVAS = ["envio"];
 
 
 const STOCK_PRODUCTOS = {
-  "Mielcitas (50u)": 2,
   "Caramelos Super Acidos Lipo (454 g)": 2,
   "Rompecabezas Plastico 6*7cm": 1,
   "Mini Luz LED Decorativa 1,4 cm (Multicolor)": 4,
@@ -56,7 +55,6 @@ const STOCK_PRODUCTOS = {
   "Globo Animalitos 40cm. (CHANCHITO CUERPO)": 3,
   "Globo Animalitos 40cm. (OVEJITA)": 2,
   "GLOBO OSO 18\"": 4,
-  "Mielcitas (50u)": 0,
   "Globo Vincha (JIRAFA)": 0,
   "Globo Vincha (ZORRITO)": 0,
   "Globo Zig Zag 45cm. (Azul)": 3,
