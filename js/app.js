@@ -9,7 +9,7 @@ const WHATSAPP = "542236010443";
 const MINIMO_COMPRA = 10000;
 const ENVIO_GRATIS_DESDE = 120000;
 
-const REGALO_DESDE = 80000;
+const REGALO_DESDE = 50000;
 const REGALO_NOMBRE = "Caja Bocaditos Bel (20u)";
 const REGALO_IMAGEN = "img/cajabel.webp"
 
