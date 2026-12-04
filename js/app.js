@@ -10,10 +10,10 @@ const MINIMO_COMPRA = 10000;
 const ENVIO_GRATIS_DESDE = 120000;
 
 const REGALO_DESDE = 80000;
-const REGALO_NOMBRE = "Botellitas con chicles (30u)";
-const REGALO_IMAGEN = "img/30botellas.webp"
+const REGALO_NOMBRE = "Caja Bocaditos Bel (20u)";
+const REGALO_IMAGEN = "img/cajabel.webp"
 
-const PROMOS_ACTIVAS = ["envio"];
+const PROMOS_ACTIVAS = ["envio", "regalo"];
 
 
 const STOCK_PRODUCTOS = {
