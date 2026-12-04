@@ -544,18 +544,6 @@
         "categoria": "Otros"
     },
     {
-        "nombre": "Árbol de Navidad 1,20 m (90 ramas)",
-        "imagen": "img/arbol.png",
-        "precio": 13900,
-        "categoria": "Navidad"
-    },
-     {
-        "nombre": "Guirnalda Led Estrella multicolor (20 luces)",
-        "imagen": "img/estrellaled.jpg",
-        "precio": 6500,
-        "categoria": "Navidad"
-    },
-    {
         "nombre": "Balanza de cocina 10k",
         "imagen": "img/balanza.jpeg",
         "precio": 8900,
