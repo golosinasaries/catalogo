@@ -131,12 +131,7 @@
         "precio": 9400,
         "categoria": "Gomitas blandas"
     },
-    {
-        "nombre": "Árbol de Navidad 1,20 m (90 ramas)",
-        "imagen": "img/arbol.png",
-        "precio": 13900,
-        "categoria": "Navidad"
-    },
+    
     {
         "nombre": "Adorno navideño Santa",
         "imagen": "img/adornobronce.jpeg",
@@ -185,12 +180,7 @@
         "precio": 6500,
         "categoria": "Navidad"
     },
-    {
-        "nombre": "Guirnalda Led Estrella multicolor (20 luces)",
-        "imagen": "img/estrellaled.jpg",
-        "precio": 6500,
-        "categoria": "Navidad"
-    },
+   
     {
         "nombre": "Guirnalda Led Copo de Nieve multicolor (20 luces)",
         "imagen": "img/copoled.jpg",
