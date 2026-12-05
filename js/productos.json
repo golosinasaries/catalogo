@@ -1,4 +1,10 @@
 ﻿[
+     {
+        "nombre": "Combo Cumple para 20 bolsitas",
+        "imagen": "img/combolag.jpeg",
+        "precio": 21900,
+        "categoria": "Combos"
+    },
     {
         "nombre": "Jugo Naranju congelar en sachet 3 sabores surtidos x30",
         "imagen": "img/naranju.webp",

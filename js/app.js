@@ -909,12 +909,7 @@ function abrirDetalleProducto(producto, navegar = false, apilar = false) {
       comparacion.append(precioSeparado, textoAhorro);
       contenido.append(comparacion);
     }
-  } else if (esComboDetalle) {
-    const nota = document.createElement("p");
-    nota.className = "descripcion-detalle-producto";
-    nota.textContent = "Este combo todavía no tiene cargada la lista de productos incluidos.";
-    contenido.append(nota);
-  }
+    }
   const agregar = document.createElement("button");
   agregar.type = "button";
   agregar.className = "agregar-producto boton-agregar-detalle";
