@@ -13,7 +13,7 @@ const REGALO_DESDE = 50000;
 const REGALO_NOMBRE = "Caja Bocaditos Bel (20u)";
 const REGALO_IMAGEN = "img/cajabel.webp"
 
-const PROMOS_ACTIVAS = ["envio", "regalo"];
+const PROMOS_ACTIVAS = ["envio"];
 
 
 const STOCK_PRODUCTOS = {
