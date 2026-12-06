@@ -301,12 +301,6 @@
         "categoria": "Alcancias"
     },
     {
-        "nombre": "Gomitas Gatitos (30u)",
-        "imagen": "img/gatito.webp",
-        "precio": 9400,
-        "categoria": "Gomitas blandas"
-    },
-    {
         "nombre": "Gomitas Macarron (30u)",
         "imagen": "img/macarron.webp",
         "precio": 9400,

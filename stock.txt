@@ -223,11 +223,12 @@
         "categoria": "Navidad"
     },
     {
-        "nombre": "Guirnalda LED Daewo Burbuja Cálida (20 luces)",
-        "imagen": "img/burbujacalida.webp",
-        "precio": 6500,
-        "categoria": "Navidad"
+        "nombre": "Gomitas Gatitos (30u)",
+        "imagen": "img/gatito.webp",
+        "precio": 9400,
+        "categoria": "Gomitas blandas"
     },
+    
      {
         "nombre": "Obleas 5 capas Frutilla Nevares 80g (Pack x6 unidades)",
         "imagen": "img/nevaresfrutilla.png",
