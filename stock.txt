@@ -167,18 +167,7 @@
         "precio": 1990,
         "categoria": "Navidad"
     },
-    {
-        "nombre": "Luces Navideñas Blancas (100 luces)",
-        "imagen": "img/lucesblancas.webp",
-        "precio": 5500,
-        "categoria": "Navidad"
-    },
-    {
-        "nombre": "Luces Navideñas Multicolor (100 luces)",
-        "imagen": "img/lucesmulti.webp",
-        "precio": 5500,
-        "categoria": "Navidad"
-    },
+   
     {
         "nombre": "Luces Meteoro 8 tubos",
         "imagen": "img/meteoro.webp",

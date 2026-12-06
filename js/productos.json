@@ -6,6 +6,18 @@
         "categoria": "Combos"
     },
     {
+        "nombre": "Luces Navideñas Blancas (100 luces)",
+        "imagen": "img/lucesblancas.webp",
+        "precio": 5500,
+        "categoria": "Navidad"
+    },
+    {
+        "nombre": "Luces Navideñas Multicolor (100 luces)",
+        "imagen": "img/lucesmulti.webp",
+        "precio": 5500,
+        "categoria": "Navidad"
+    },
+    {
         "nombre": "Jugo Naranju congelar en sachet 3 sabores surtidos x30",
         "imagen": "img/naranju.webp",
         "precio": 7500,
