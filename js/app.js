@@ -10,10 +10,10 @@ const MINIMO_COMPRA = 10000;
 const ENVIO_GRATIS_DESDE = 120000;
 
 const REGALO_DESDE = 50000;
-const REGALO_NOMBRE = "Caja Bocaditos Bel (20u)";
-const REGALO_IMAGEN = "img/cajabel.webp"
+const REGALO_NOMBRE = "Caja Oblita de DDL (48u)";
+const REGALO_IMAGEN = "img/oblita_ddl.webp"
 
-const PROMOS_ACTIVAS = ["envio"];
+const PROMOS_ACTIVAS = ["envio", "regalo"];
 
 
 const STOCK_PRODUCTOS = {
