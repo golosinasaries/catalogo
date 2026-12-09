@@ -30,6 +30,8 @@ const STOCK_PRODUCTOS = {
   "Globo Feliz Navidad verde 45 cm.": 9,
   "GUIRNALDA FELIZ CUMPLE BROWNS": 15,
   "Guirnalda Feliz Cumpleaños Multicolor": 12,
+  "Botellitas con chicles (30u)": 0,
+  "Botellitas con chicles  30 unidades por pack, caja x10 packs": 0,
   "Globo Pelota Futbol 45cm (NEGRO/AMARILLO)": 14,
   "Globo Pelota Rugby Metalizado 50cm": 10,
   "Globo Corazón Pastel 45 cm. (Rosa)": 12,
