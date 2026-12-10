@@ -669,48 +669,6 @@
     "categoria": "Cotillón"
   },
   {
-    "nombre": "Librito para pintar Stitch + 6 colores",
-    "imagen": "img/librito1.webp",
-    "precio": 1900,
-    "categoria": "Cotillón"
-  },
-  {
-    "nombre": "Librito para pintar K-pop + 6 colores",
-    "imagen": "img/librito4.webp",
-    "precio": 1900,
-    "categoria": "Cotillón"
-  },
-  {
-    "nombre": "Librito para pintar Dragon Ball Z + 6 colores",
-    "imagen": "img/librito5.webp",
-    "precio": 1900,
-    "categoria": "Cotillón"
-  },
-  {
-    "nombre": "Librito para pintar Spiderman + 6 colores",
-    "imagen": "img/librito3.webp",
-    "precio": 1900,
-    "categoria": "Cotillón"
-  },
-  {
-    "nombre": "Librito para pintar Capibara + 6 colores",
-    "imagen": "img/librito6.webp",
-    "precio": 1900,
-    "categoria": "Cotillón"
-  },
-  {
-    "nombre": "Librito para pintar Toy Story + 6 colores",
-    "imagen": "img/librito7.webp",
-    "precio": 1900,
-    "categoria": "Cotillón"
-  },
-  {
-    "nombre": "Pack x3 Libritos surtidos para pintar + 18 colores",
-    "imagen": "img/librito2.webp",
-    "precio": 4500,
-    "categoria": "Cotillón"
-  },
-  {
     "nombre": "",
     "imagen": "img/blanco.jpeg",
     "precio": 0,
