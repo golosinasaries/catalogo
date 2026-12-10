@@ -10,7 +10,7 @@ const MINIMO_COMPRA = 10000;
 const ENVIO_GRATIS_DESDE = 120000;
 
 const REGALO_DESDE = 50000;
-const REGALO_NOMBRE = "g";
+const REGALO_NOMBRE = "Oblita de DDL (48u)";
 const REGALO_IMAGEN = "img/oblita_ddl.webp"
 
 const PROMOS_ACTIVAS = ["envio", "regalo"];
@@ -578,7 +578,7 @@ function abrirDetalleProducto(producto, navegar = false, apilar = false) {
 
 
   const fotosMultiplesDetalle = {
-    "Botellitas con chicles (30u)": ["img/botellitas.webp","img/30botellas.webp"],
+    "Botellitas con chicles (30u)": ["img/botellitas.webp", "img/30botellas.webp"],
     "Pack x3 Libritos surtidos para pintar + 18 colores": ["img/librito2.webp", "img/librito6.webp", "img/librito3.webp", "img/librito1.webp", "img/librito4.webp", "img/librito5.webp", "img/librito7.webp"],
     "Spiner pelota antiestrés (CLASSIC OPACO)": ["img/videospiner_.mp4", "img/spin.webp"],
     "Librito para pintar Stitch + 6 colores": ["img/librito1.webp", "img/librito2.webp"],
@@ -911,7 +911,7 @@ function abrirDetalleProducto(producto, navegar = false, apilar = false) {
       comparacion.append(precioSeparado, textoAhorro);
       contenido.append(comparacion);
     }
-    }
+  }
   const agregar = document.createElement("button");
   agregar.type = "button";
   agregar.className = "agregar-producto boton-agregar-detalle";
@@ -1467,7 +1467,6 @@ function agregarAlCarrito(producto) {
       cantidad: 1
     });
   }
-
   renderizarProductos();
   renderizarCarrito();
 
@@ -2131,6 +2130,21 @@ async function iniciarCatalogo() {
 
     renderizarProductos();
     renderizarCarrito();
+
+        // Abrir automáticamente el producto indicado en el enlace
+    const idCompartido = new URLSearchParams(window.location.search).get("producto");
+
+    if (idCompartido) {
+      const productoCompartido = estado.productos.find(
+        producto => String(producto.id) === idCompartido
+      );
+
+      if (productoCompartido) {
+        requestAnimationFrame(() => {
+          abrirDetalleProducto(productoCompartido);
+        });
+      }
+    }
   } catch (error) {
     console.error("Error al cargar los productos:", error);
 
