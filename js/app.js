@@ -309,6 +309,12 @@ function cerrarDetalleProducto(desdeHistorial = false) {
 
   fondo.remove();
 
+  if (new URLSearchParams(window.location.search).has("producto")) {
+    const url = new URL(window.location.href);
+    url.searchParams.delete("producto");
+    history.replaceState(history.state, "", url);
+  }
+
   requestAnimationFrame(() => {
     const tarjeta = [...elementos.productos.querySelectorAll(".tarjeta-producto")]
       .find(item =>
@@ -529,18 +535,33 @@ function abrirDetalleProducto(producto, navegar = false, apilar = false) {
   const detalleYaAbierto = Boolean(document.querySelector(".modal-detalle-fondo"));
   const fondoExistente = navegar ? document.querySelector(".modal-detalle-fondo") : null;
 
+  const urlProducto = new URL(window.location.href);
+  urlProducto.searchParams.set("producto", producto.id);
+
   if (navegar && apilar && fondoExistente) {
     history.pushState(
       { ...history.state, ariesOverlay: "detalle-apilado" },
-      ""
+      "",
+      urlProducto
     );
   } else if (!detalleYaAbierto) {
-    history.pushState(
+    if (urlProducto.searchParams.get("producto") === String(producto.id) &&
+      new URLSearchParams(window.location.search).get("producto") === String(producto.id)) {
+      // El producto llegó desde un enlace compartido.
+    } else {
+      history.pushState(
+        { ...history.state, ariesOverlay: "detalle" },
+        "",
+        urlProducto
+      );
+    }
+  } else if (navegar) {
+    history.replaceState(
       { ...history.state, ariesOverlay: "detalle" },
-      ""
+      "",
+      urlProducto
     );
   }
-
 
   if (!fondoExistente) {
     document.querySelector(".modal-detalle-fondo")?.remove();
@@ -2131,7 +2152,7 @@ async function iniciarCatalogo() {
     renderizarProductos();
     renderizarCarrito();
 
-        // Abrir automáticamente el producto indicado en el enlace
+    // Abrir automáticamente el producto indicado en el enlace
     const idCompartido = new URLSearchParams(window.location.search).get("producto");
 
     if (idCompartido) {
