@@ -6,6 +6,12 @@
         "categoria": "Combos"
     },
     {
+        "nombre": "Canasta Navideña",
+        "imagen": "img/combonavideño.png",
+        "precio": 28900,
+        "categoria": "Navidad"
+    },
+    {
         "nombre": "Luces Navideñas Blancas (100 luces)",
         "imagen": "img/lucesblancas.webp",
         "precio": 5500,
