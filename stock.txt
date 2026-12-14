@@ -186,6 +186,12 @@
         "categoria": "Alcancias"
     },
     {
+        "nombre": "Gomitas Ojos (30u)",
+        "imagen": "img/ojos.webp",
+        "precio": 9400,
+        "categoria": "Gomitas blandas"
+    },
+    {
         "nombre": "Alcancí­a Pollito Amarillo (con 12 gelatinas en su interior)",
         "imagen": "img/pollitoamarillo.webp",
         "precio": 6900,
