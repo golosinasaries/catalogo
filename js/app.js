@@ -1119,9 +1119,23 @@ function renderizarProductos() {
           ? !esBlanqueria
           : productoTieneCategoria(producto, estado.categoria);
 
-    const coincideBusqueda = producto.nombre
+    const textoBusqueda = estado.busqueda
       .toLocaleLowerCase("es-AR")
-      .includes(estado.busqueda.toLocaleLowerCase("es-AR"));
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "");
+
+    const nombreProducto = producto.nombre
+      .toLocaleLowerCase("es-AR")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "");
+
+    const precioProducto = String(Number(producto.precio));
+
+    const busquedaNumerica = estado.busqueda.replace(/\D/g, "");
+
+    const coincideBusqueda =
+      nombreProducto.includes(textoBusqueda) ||
+      (busquedaNumerica && precioProducto.includes(busquedaNumerica));
 
     return coincideCategoria && coincideBusqueda;
   });
