@@ -102,15 +102,15 @@
         "categoria": "Caramelos"
     },
     {
-        "nombre": "OPEN CANDY caramelo en polvo explosivo sabor frutilla (3u)",
+        "nombre": "OPEN CANDY caramelo en polvo explosivo sabor frutilla",
         "imagen": "img/openboomfrutilla.png",
-        "precio": 2000,
+        "precio": 690,
         "categoria": "Caramelos"
     },
     {
-        "nombre": "Boom Lollipop Chupetin Explosivo Frutilla Y Arándano (3u)",
+        "nombre": "Boom Lollipop Chupetin Explosivo Frutilla Y Arándano",
         "imagen": "img/openboomchupetin.webp",
-        "precio": 2800,
+        "precio": 950,
         "categoria": "Chupetines"
     },
     {
