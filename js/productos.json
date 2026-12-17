@@ -1,5 +1,17 @@
 ﻿[
     {
+        "nombre": "Alcancí­a Pollito Rojo (con 12 gelatinas en su interior)",
+        "imagen": "img/pollito.webp",
+        "precio": 6900,
+        "categoria": "Alcancias"
+    },
+    {
+        "nombre": "Alcancí­a Pollito Amarillo (con 12 gelatinas en su interior)",
+        "imagen": "img/pollitoamarillo.webp",
+        "precio": 6900,
+        "categoria": "Alcancias"
+    },
+    {
         "nombre": "Gomitas Ojos (30u)",
         "imagen": "img/ojos.webp",
         "precio": 9400,

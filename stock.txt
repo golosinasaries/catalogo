@@ -179,19 +179,6 @@
     "precio": 1900,
     "categoria": "Cotillón"
   },
-    {
-        "nombre": "Alcancí­a Pollito Rojo (con 12 gelatinas en su interior)",
-        "imagen": "img/pollito.webp",
-        "precio": 6900,
-        "categoria": "Alcancias"
-    },
-   
-    {
-        "nombre": "Alcancí­a Pollito Amarillo (con 12 gelatinas en su interior)",
-        "imagen": "img/pollitoamarillo.webp",
-        "precio": 6900,
-        "categoria": "Alcancias"
-    },
   {
     "nombre": "Pack x3 Libritos surtidos para pintar + 18 colores",
     "imagen": "img/librito2.webp",
