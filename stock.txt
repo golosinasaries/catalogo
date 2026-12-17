@@ -185,12 +185,7 @@
         "precio": 6900,
         "categoria": "Alcancias"
     },
-    {
-        "nombre": "Gomitas Ojos (30u)",
-        "imagen": "img/ojos.webp",
-        "precio": 9400,
-        "categoria": "Gomitas blandas"
-    },
+   
     {
         "nombre": "Alcancí­a Pollito Amarillo (con 12 gelatinas en su interior)",
         "imagen": "img/pollitoamarillo.webp",
@@ -336,12 +331,6 @@
         "imagen": "img/nevaresfrutilla.png",
         "precio": 5880,
         "categoria": "Galletitas"
-    },
-    {
-        "nombre": "Gomitas Frutillas (30u)",
-        "imagen": "img/frutilla.webp",
-        "precio": 9400,
-        "categoria": "Gomitas blandas"
     },
     {
     "nombre": "Globo Metalizado Santa en Trineo Feliz Navidad 45 cm.",

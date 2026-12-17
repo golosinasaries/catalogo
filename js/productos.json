@@ -1,5 +1,17 @@
 ﻿[
-     {
+    {
+        "nombre": "Gomitas Ojos (30u)",
+        "imagen": "img/ojos.webp",
+        "precio": 9400,
+        "categoria": "Gomitas blandas"
+    },
+    {
+        "nombre": "Gomitas Frutillas (30u)",
+        "imagen": "img/frutilla.webp",
+        "precio": 9400,
+        "categoria": "Gomitas blandas"
+    },
+    {
         "nombre": "Combo Cumple para 20 bolsitas",
         "imagen": "img/combolag1.jpeg",
         "precio": 19000,
