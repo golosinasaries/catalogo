@@ -102,6 +102,12 @@
         "categoria": "Turrones"
     },
     {
+        "nombre":  "Pastillitas Frutales Fanty (30u)",
+        "imagen":  "img/pastillitas.webp",
+        "precio":  11800,
+        "categoria":  "Pastillitas"
+    },
+    {
         "nombre": "Cars con pastillitas (30u)",
         "imagen": "img/cars.webp",
         "precio": 13800,
@@ -415,12 +421,6 @@
         "nombre": "Chicles Rellenos TNT Súper Ácido (40u)",
         "imagen": "img/tntrellenos.webp",
         "precio": 7900,
-        "categoria": "Chicles"
-    },
-    {
-        "nombre": "Chicle Globo Tennis Open (30u)",
-        "imagen": "img/tennis.webp",
-        "precio": 5900,
         "categoria": "Chicles"
     },
     {

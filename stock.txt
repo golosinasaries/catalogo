@@ -180,6 +180,12 @@
     "categoria": "Cotillón"
   },
   {
+        "nombre": "Chicle Globo Tennis Open (30u)",
+        "imagen": "img/tennis.webp",
+        "precio": 5900,
+        "categoria": "Chicles"
+    },
+  {
     "nombre": "Pack x3 Libritos surtidos para pintar + 18 colores",
     "imagen": "img/librito2.webp",
     "precio": 4500,
