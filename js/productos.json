@@ -54,6 +54,12 @@
         "categoria": "Navidad"
     },
     {
+        "nombre": "Gomitas Nemo (30u)",
+        "imagen": "img/nemo.jpeg",
+        "precio": 9400,
+        "categoria": "Gomitas blandas"
+    },
+    {
         "nombre": " Chupetines Sugus Terroríficos 384 G",
         "imagen": "img/sugusterror.jpg",
         "precio": 5800,
@@ -102,10 +108,10 @@
         "categoria": "Turrones"
     },
     {
-        "nombre":  "Pastillitas Frutales Fanty (30u)",
-        "imagen":  "img/pastillitas.webp",
-        "precio":  11800,
-        "categoria":  "Pastillitas"
+        "nombre": "Pastillitas Frutales Fanty (30u)",
+        "imagen": "img/pastillitas.webp",
+        "precio": 11800,
+        "categoria": "Pastillitas"
     },
     {
         "nombre": "Cars con pastillitas (30u)",
