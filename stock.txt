@@ -30,6 +30,12 @@
         "categoria": "Gomitas blandas"
     },
      {
+        "nombre": "Chupetines 2 in 1 (60u)",
+        "imagen": "img/dosenuno.webp",
+        "precio": 11900,
+        "categoria": "Chupetines"
+    },
+     {
         "nombre": "Rompecabezas Plastico 6*7cm",
         "imagen": "img/rompecabezas.webp",
         "precio": 1200,
