@@ -9,11 +9,11 @@ const WHATSAPP = "542236010443";
 const MINIMO_COMPRA = 10000;
 const ENVIO_GRATIS_DESDE = 120000;
 
-const REGALO_DESDE = 50000;
-const REGALO_NOMBRE = "Gomitas Dinos (30u)";
-const REGALO_IMAGEN = "img/gomitasdinos.webp"
+const REGALO_DESDE = 60000;
+const REGALO_NOMBRE = "Chicles WhatsApp Selección Caja x20, 5 chicles cada uno";
+const REGALO_IMAGEN = "img/chicleseleccion.webp"
 
-const PROMOS_ACTIVAS = ["envio"];
+const PROMOS_ACTIVAS = ["envio","regalo"];
 
 
 const STOCK_PRODUCTOS = {
@@ -1643,7 +1643,7 @@ function actualizarAvisoEnvioGratis(subtotal = 0) {
     } else if (subtotal > 0) {
       texto.textContent = `🎁 Sumá ${formatoPrecio(REGALO_DESDE - subtotal)} más para conseguir un regalo.`;
     } else {
-      texto.textContent = `🎁 Regalo en compras desde ${formatoPrecio(REGALO_DESDE)}.`;
+      texto.textContent = `🎁 Regalo en compras desde ${formatoPrecio(REGALO_DESDE)}`;
     }
   } else if (envioActivo) {
     if (tieneEnvio) {
