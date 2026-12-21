@@ -12,6 +12,12 @@
         "categoria": "Alcancias"
     },
     {
+        "nombre": "Smack Bar (30u)",
+        "imagen": "img/smackbar30.webp",
+        "precio": 9500,
+        "categoria": "Chocolates"
+    },
+    {
         "nombre": "Gomitas Ojos (30u)",
         "imagen": "img/ojos.webp",
         "precio": 9400,
