@@ -102,12 +102,6 @@
         "categoria": "Chocolates"
     },
     {
-        "nombre": "Chocolate La Piñata con Maní 100 g",
-        "imagen": "img/pilatachocolate.webp",
-        "precio": 1990,
-        "categoria": "Chocolates"
-    },
-    {
         "nombre": "Turrón Misky (10u)",
         "imagen": "img/turronmisky.webp",
         "precio": 3500,

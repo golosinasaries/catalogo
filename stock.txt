@@ -23,6 +23,12 @@
         "precio": 9500,
         "categoria": "Chocolates"
     },
+      {
+        "nombre": "Chocolate La Piñata con Maní 100 g",
+        "imagen": "img/pilatachocolate.webp",
+        "precio": 1990,
+        "categoria": "Chocolates"
+    },
      {
         "nombre": "Gomitas Fantasmita (30u)",
         "imagen": "img/fantasmitas.webp",
