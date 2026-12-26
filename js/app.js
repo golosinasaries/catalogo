@@ -10,8 +10,8 @@ const MINIMO_COMPRA = 10000;
 const ENVIO_GRATIS_DESDE = 120000;
 
 const REGALO_DESDE = 60000;
-const REGALO_NOMBRE = "Chicles WhatsApp Selección Caja x20";
-const REGALO_IMAGEN = "img/chicleseleccion.webp"
+const REGALO_NOMBRE = "Gomita Helado (30u)";
+const REGALO_IMAGEN = "img/helado.webp"
 
 const PROMOS_ACTIVAS = ["envio","regalo"];
 
