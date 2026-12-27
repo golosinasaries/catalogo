@@ -30,6 +30,12 @@
         "categoria": "Chocolates"
     },
      {
+        "nombre": "iPhone Pinball con pastillitas (30u)",
+        "imagen": "img/iphone.webp",
+        "precio": 13800,
+        "categoria": "Pastillas"
+    },
+     {
         "nombre": "Gomitas Fantasmita (30u)",
         "imagen": "img/fantasmitas.webp",
         "precio": 9400,
