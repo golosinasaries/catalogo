@@ -13,7 +13,7 @@ const REGALO_DESDE = 60000;
 const REGALO_NOMBRE = "Gomita Helado (30u)";
 const REGALO_IMAGEN = "img/helado.webp"
 
-const PROMOS_ACTIVAS = ["envio","regalo"];
+const PROMOS_ACTIVAS = ["envio"];
 
 
 const STOCK_PRODUCTOS = {
