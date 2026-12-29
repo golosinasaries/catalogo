@@ -30,6 +30,12 @@
         "categoria": "Chocolates"
     },
      {
+        "nombre": "Chupetines con led Capibara (30u)",
+        "imagen": "img/capiled.webp",
+        "precio": 12900,
+        "categoria": "Chupetines"
+    },
+     {
         "nombre": "iPhone Pinball con pastillitas (30u)",
         "imagen": "img/iphone.webp",
         "precio": 13800,
