@@ -1,559 +1,9 @@
 ﻿[
     {
-        "nombre": "Alcancí­a Pollito Rojo (con 12 gelatinas en su interior)",
-        "imagen": "img/pollito.webp",
-        "precio": 6900,
-        "categoria": "Alcancias"
-    },
-    {
-        "nombre": "Alcancí­a Pollito Amarillo (con 12 gelatinas en su interior)",
-        "imagen": "img/pollitoamarillo.webp",
-        "precio": 6900,
-        "categoria": "Alcancias"
-    },
-    {
-        "nombre": "Smack Bar (30u)",
-        "imagen": "img/smackbar30.webp",
-        "precio": 9500,
-        "categoria": "Chocolates"
-    },
-    {
-        "nombre": "Gomitas Ojos (30u)",
-        "imagen": "img/ojos.webp",
-        "precio": 9400,
-        "categoria": "Gomitas blandas"
-    },
-    {
-        "nombre": "Gomitas Frutillas (30u)",
-        "imagen": "img/frutilla.webp",
-        "precio": 9400,
-        "categoria": "Gomitas blandas"
-    },
-    {
         "nombre": "Combo Cumple para 20 bolsitas",
         "imagen": "img/combolag1.jpeg",
         "precio": 19000,
         "categoria": "Combos"
-    },
-    {
-        "nombre": "Canasta Navideña",
-        "imagen": "img/combonavideño.png",
-        "precio": 28900,
-        "categoria": "Navidad"
-    },
-    {
-        "nombre": "Luces Navideñas Blancas (100 luces)",
-        "imagen": "img/lucesblancas.webp",
-        "precio": 5500,
-        "categoria": "Navidad"
-    },
-    {
-        "nombre": "Luces Navideñas Multicolor (100 luces)",
-        "imagen": "img/lucesmulti.webp",
-        "precio": 5500,
-        "categoria": "Navidad"
-    },
-    {
-        "nombre": "Guirnalda LED Daewo Burbuja Cálida (20 luces)",
-        "imagen": "img/burbujacalida.webp",
-        "precio": 6500,
-        "categoria": "Navidad"
-    },
-    {
-        "nombre": "Gomitas Nemo (30u)",
-        "imagen": "img/nemo.webp",
-        "precio": 9400,
-        "categoria": "Gomitas blandas"
-    },
-    {
-        "nombre": " Chupetines Sugus Terroríficos 384 G",
-        "imagen": "img/sugusterror.jpg",
-        "precio": 5800,
-        "categoria": "Chupetines"
-    },
-    {
-        "nombre": "Jugo Naranju congelar en sachet 3 sabores surtidos x30",
-        "imagen": "img/naranju.webp",
-        "precio": 7500,
-        "categoria": "Otros"
-    },
-    {
-        "nombre": "Chupetines Halloween (30u)",
-        "imagen": "img/Halloween.webp",
-        "precio": 10900,
-        "categoria": "Chupetines"
-    },
-    {
-        "nombre": "Chocolates Surtido Especial Arcor 223g",
-        "imagen": "img/surtidoespecial.webp",
-        "precio": 8500,
-        "categoria": "Chocolates"
-    },
-    {
-        "nombre": "Bocaditos Bel (50u)",
-        "imagen": "img/bombones_surtidos.webp",
-        "precio": 9500,
-        "categoria": "Chocolates"
-    },
-    {
-        "nombre": "Caja Bocaditos Bel (20u)",
-        "imagen": "img/cajabel.webp",
-        "precio": 6900,
-        "categoria": "Chocolates"
-    },
-    {
-        "nombre": "Turrón Misky (10u)",
-        "imagen": "img/turronmisky.webp",
-        "precio": 3500,
-        "categoria": "Turrones"
-    },
-    {
-        "nombre": "Pastillitas Frutales Fanty (30u)",
-        "imagen": "img/pastillitas.webp",
-        "precio": 11800,
-        "categoria": "Pastillitas"
-    },
-    {
-        "nombre": "Cars con pastillitas (30u)",
-        "imagen": "img/cars.webp",
-        "precio": 13800,
-        "categoria": "Pastillas"
-    },
-    {
-        "nombre": "Chupetines con Led Oreo (30u)",
-        "imagen": "img/oreoled.webp",
-        "precio": 12900,
-        "categoria": "Chupetines"
-    },
-    {
-        "nombre": "Gomitas Yummy Dientes 500g",
-        "imagen": "img/yummydientes.webp",
-        "precio": 8500,
-        "categoria": "Gomitas 500g"
-    },
-    {
-        "nombre": "Mielcitas (50u)",
-        "imagen": "img/mielcitass.webp",
-        "precio": 5500,
-        "categoria": "Caramelos"
-    },
-    {
-        "nombre": "OPEN CANDY caramelo en polvo explosivo sabor frutilla",
-        "imagen": "img/openboomfrutilla.png",
-        "precio": 690,
-        "categoria": "Caramelos"
-    },
-    {
-        "nombre": "Boom Lollipop Chupetin Explosivo Frutilla Y Arándano",
-        "imagen": "img/openboomchupetin.webp",
-        "precio": 950,
-        "categoria": "Chupetines"
-    },
-    {
-        "nombre": "Cucuruchos Helado Chocolate (30u)",
-        "imagen": "img/cucuruchochocolate.webp",
-        "precio": 14900,
-        "categoria": "Galletitas"
-    },
-    {
-        "nombre": "Cucuruchos Helado Frutilla (30u)",
-        "imagen": "img/cucuruchohelado.webp",
-        "precio": 14900,
-        "categoria": "Galletitas"
-    },
-    {
-        "nombre": "Gomitas Dinos (30u)",
-        "imagen": "img/gomitasdinos.webp",
-        "precio": 9400,
-        "categoria": "Gomitas blandas"
-    },
-    {
-        "nombre": "Trompetas con pastillitas (30u)",
-        "imagen": "img/trompeta.webp",
-        "precio": 13800,
-        "categoria": "Pastillas"
-    },
-    {
-        "nombre": "Gomitas Calabaza (30u)",
-        "imagen": "img/calabaza.webp",
-        "precio": 9400,
-        "categoria": "Gomitas blandas"
-    },
-    {
-        "nombre": "Chupetines Hongos (30u)",
-        "imagen": "img/hongos.webp",
-        "precio": 10900,
-        "categoria": "Chupetines"
-    },
-    {
-        "nombre": "Chupetines Pirulin Monster (30u)",
-        "imagen": "img/piruletas.webp",
-        "precio": 10900,
-        "categoria": "Chupetines"
-    },
-    {
-        "nombre": "Chupetines Heladitos (30u)",
-        "imagen": "img/chupetinhelado.webp",
-        "precio": 10900,
-        "categoria": "Chupetines"
-    },
-    {
-        "nombre": "Chupetines Silbato 📣 Simpsons (20u)",
-        "imagen": "img/silbato.webp",
-        "precio": 10800,
-        "categoria": "Chupetines"
-    },
-    {
-        "nombre": "Chupetines con led Mc Donalds (30u)",
-        "imagen": "img/mc.webp",
-        "precio": 12900,
-        "categoria": "Chupetines"
-    },
-    {
-        "nombre": "Chupetines Donas con led (30u)",
-        "imagen": "img/donaled1.webp",
-        "precio": 12900,
-        "categoria": "Chupetines"
-    },
-    {
-        "nombre": "Chupetines Kuromy con led (30u)",
-        "imagen": "img/kuromyled1.webp",
-        "precio": 12900,
-        "categoria": "Chupetines"
-    },
-    {
-        "nombre": "Chupetines Maradona con led (30u)",
-        "imagen": "img/maradonaled1.png",
-        "precio": 10900,
-        "categoria": "Chupetines"
-    },
-    {
-        "nombre": "Camiseta Pinball con pastillitas (30u)",
-        "imagen": "img/r11.webp",
-        "precio": 13800,
-        "categoria": "Pastillas"
-    },
-    {
-        "nombre": "Chupetines Merlina (30u)",
-        "imagen": "img/merlina4.webp",
-        "precio": 12500,
-        "categoria": "Chupetines"
-    },
-    {
-        "nombre": "Huevos Sorpresa Dinos  (30u)",
-        "imagen": "img/sorpresadino.webp",
-        "precio": 14500,
-        "categoria": "Huevos sorpresa"
-    },
-    {
-        "nombre": "Botellitas con chicles (30u)",
-        "imagen": "img/botellitas.webp",
-        "precio": 12900,
-        "categoria": "Chicles"
-    },
-    {
-        "nombre": "Chupetines Pelotitas (50u)",
-        "imagen": "img/pelotitas.webp",
-        "precio": 5500,
-        "categoria": "Chupetines"
-    },
-    {
-        "nombre": "Chupetines Pelotitas Pinta Lengua (50u)",
-        "imagen": "img/pelotitaspintalengua.webp",
-        "precio": 5900,
-        "categoria": "Chupetines"
-    },
-    {
-        "nombre": "Chupetines con led Capibara (30u)",
-        "imagen": "img/capiled.webp",
-        "precio": 12900,
-        "categoria": "Chupetines"
-    },
-    {
-        "nombre": "Chupetines con led Unicornio (30u)",
-        "imagen": "img/unicornioled1.webp",
-        "precio": 12900,
-        "categoria": "Chupetines"
-    },
-    {
-        "nombre": "Chicles Barbie (30u)",
-        "imagen": "img/barbie.webp",
-        "precio": 12000,
-        "categoria": "Chicles"
-    },
-    {
-        "nombre": "Pastillitas Lucky (385 g)",
-        "imagen": "img/jucky.webp",
-        "precio": 5800,
-        "categoria": "Pastillitas"
-    },
-    {
-        "nombre": "Latitas con chicles (30 latitas)",
-        "imagen": "img/latas.webp",
-        "precio": 14900,
-        "categoria": "Chicles"
-    },
-    {
-        "nombre": "Gomitas de Boca nuevo (30u)",
-        "imagen": "img/Boca.png",
-        "precio": 9400,
-        "categoria": "Gomitas blandas"
-    },
-    {
-        "nombre": "Gomitas de Boca (30u)",
-        "imagen": "img/boca.jpg",
-        "precio": 9000,
-        "categoria": "Gomitas blandas",
-        "video": "img/videoboca.mp4"
-    },
-    {
-        "nombre": "Gomitas de River (30u)",
-        "imagen": "img/river.jpg",
-        "precio": 9000,
-        "categoria": "Gomitas blandas"
-    },
-    {
-        "nombre": "Gomitas de River nuevo (30u)",
-        "imagen": "img/River.png",
-        "precio": 9400,
-        "categoria": "Gomitas blandas"
-    },
-    {
-        "nombre": "Gomitas Macarron (30u)",
-        "imagen": "img/macarron.webp",
-        "precio": 9400,
-        "categoria": "Gomitas blandas"
-    },
-    {
-        "nombre": " Chicles WhatsApp Selección Caja x20, 5 chicles cada uno",
-        "imagen": "img/chicleseleccion.webp",
-        "precio": 8500,
-        "categoria": "Chicles"
-    },
-    {
-        "nombre": "Gomitas Oreo (30u)",
-        "imagen": "img/gomitasoreo.webp",
-        "precio": 9400,
-        "categoria": "Gomitas blandas"
-    },
-    {
-        "nombre": "Gomita Helado (30u)",
-        "imagen": "img/helado.webp",
-        "precio": 10500,
-        "categoria": "Gomitas blandas"
-    },
-    {
-        "nombre": "Caramelos Super Acidos Lipo (454 g)",
-        "imagen": "img/superacidos.webp",
-        "precio": 6300,
-        "categoria": "Caramelos"
-    },
-    {
-        "nombre": "Gomitas Astronauta (30u)",
-        "imagen": "img/astronauta.webp",
-        "precio": 9400,
-        "categoria": "Gomitas blandas"
-    },
-    {
-        "nombre": "Oblita de Frutilla (48u)",
-        "imagen": "img/oblitafrutilla.webp",
-        "precio": 7500,
-        "categoria": "Galletitas"
-    },
-    {
-        "nombre": "Oblita de DDL (48u)",
-        "imagen": "img/oblita_ddl.webp",
-        "precio": 7500,
-        "categoria": "Galletitas"
-    },
-    {
-        "nombre": "Nutello (30u)",
-        "imagen": "img/nutello.webp",
-        "precio": 12500,
-        "categoria": "Chocolates",
-        "categoriasAdicionales": [
-            "Galletitas"
-        ]
-    },
-    {
-        "nombre": "Chicle Fierita Globo sabor Frutilla (95u)",
-        "imagen": "img/recargadofrutilla.webp",
-        "precio": 7900,
-        "categoria": "Chicles"
-    },
-    {
-        "nombre": "Chicle Fierita Globo sabor Menta (95u)",
-        "imagen": "img/globomenta.webp",
-        "precio": 7900,
-        "categoria": "Chicles"
-    },
-    {
-        "nombre": "Chicle Fierita Recargado Mundial (50u)",
-        "imagen": "img/fieritarecargadomundial.webp",
-        "precio": 7900,
-        "categoria": "Chicles"
-    },
-    {
-        "nombre": "Chicle Fierita Recargado - Menta (50u)",
-        "imagen": "img/recargadomenta.webp",
-        "precio": 6900,
-        "categoria": "Chicles"
-    },
-    {
-        "nombre": "Chicle Fierita Recargado - Frutilla (50u)",
-        "imagen": "img/fieritarecargadofrutilla.webp",
-        "precio": 6900,
-        "categoria": "Chicles"
-    },
-    {
-        "nombre": "Chicle Fierita Recargado - Tutti Frutti (50u)",
-        "imagen": "img/fieritarecargado.webp",
-        "precio": 6900,
-        "categoria": "Chicles"
-    },
-    {
-        "nombre": "Chicles Rellenos TNT Súper Ácido (40u)",
-        "imagen": "img/tntrellenos.webp",
-        "precio": 7900,
-        "categoria": "Chicles"
-    },
-    {
-        "nombre": "Pastillas Alka sabor Menta (12u)",
-        "imagen": "img/alkamenta.webp",
-        "precio": 6900,
-        "categoria": "Pastillitas"
-    },
-    {
-        "nombre": "Pastillas Alka sabor Cherry Mentol (12u)",
-        "imagen": "img/alkacherry.webp",
-        "precio": 6900,
-        "categoria": "Pastillitas"
-    },
-    {
-        "nombre": "Pastillas D.R.F Sabor Menta (12u)",
-        "imagen": "img/drfmenta.webp",
-        "precio": 6200,
-        "categoria": "Pastillitas"
-    },
-    {
-        "nombre": "Pastillas Freegells Menta (12u)",
-        "imagen": "img/freegells_menta.webp",
-        "precio": 5900,
-        "categoria": "Pastillitas"
-    },
-    {
-        "nombre": "Caramelos Halls Menta-Lyptus (12u)",
-        "imagen": "img/hallsverde.webp",
-        "precio": 9900,
-        "categoria": "Pastillitas"
-    },
-    {
-        "nombre": "Caramelos Halls Extra Strong (12u)",
-        "imagen": "img/hallsnegras.avif",
-        "precio": 9900,
-        "categoria": "Pastillitas"
-    },
-    {
-        "nombre": " Pastillas BULL DOG TUTTI FRUTTI 30g (Pack x3 unidades)",
-        "imagen": "img/30tuti.png",
-        "precio": 2500,
-        "categoria": "Pastillitas"
-    },
-    {
-        "nombre": " Pastillas BULL DOG MIX 30g (Pack x3 unidades)",
-        "imagen": "img/mix30.webp",
-        "precio": 2500,
-        "categoria": "Pastillitas"
-    },
-    {
-        "nombre": "Riquito Alfajor Simple DDL (10u)",
-        "imagen": "img/riquitosimple.webp",
-        "precio": 2900,
-        "categoria": "Alfajores"
-    },
-    {
-        "nombre": "Alfajor Guaymallén Simple Blanco (10u)",
-        "imagen": "img/guaysimpleblanco.webp",
-        "precio": 4900,
-        "categoria": "Alfajores"
-    },
-    {
-        "nombre": "Alfajor Guaymallén Simple Negro (10u)",
-        "imagen": "img/guaysimplenegro.webp",
-        "precio": 4900,
-        "categoria": "Alfajores"
-    },
-    {
-        "nombre": "Caramelos masticables Fierita Granjero (100u)",
-        "imagen": "img/fieritagranjero.webp",
-        "precio": 4500,
-        "categoria": "Caramelos"
-    },
-    {
-        "nombre": "Gomitas RiCo Más 500g",
-        "imagen": "img/ricomas.webp",
-        "precio": 6900,
-        "categoria": "Gomitas 500g"
-    },
-    {
-        "nombre": "Bombuchas (100u)",
-        "imagen": "img/bombulla.webp",
-        "precio": 1900,
-        "categoria": "Otros"
-    },
-    {
-        "nombre": "Botellitas con chicles  30 unidades por pack, caja x10 packs",
-        "imagen": "img/botellitas.webp",
-        "precio": 112000,
-        "categoria": "Bultos cerrados"
-    },
-    {
-        "nombre": "Chupetines con led Unicornio  30 unidades por pack, caja x10 packs",
-        "imagen": "img/unicornioled1.webp",
-        "precio": 105000,
-        "categoria": "Bultos cerrados"
-    },
-    {
-        "nombre": "Caramelos masticables Yum Yum bolsa 300 g",
-        "imagen": "img/yumyum.webp",
-        "precio": 4500,
-        "categoria": "Caramelos"
-    },
-    {
-        "nombre": "Cubo Magico",
-        "imagen": "img/cubo.png",
-        "precio": 1800,
-        "categoria": "Otros"
-    },
-    {
-        "nombre": "Rompecabezas Plastico 6*7cm",
-        "imagen": "img/rompecabezas.webp",
-        "precio": 1200,
-        "categoria": "Otros"
-    },
-    {
-        "nombre": "Set Canasta Chica De Agujas De Coser - 19 Agujas Y Enebrador",
-        "imagen": "img/aguja1.webp",
-        "precio": 1300,
-        "categoria": "Otros"
-    },
-    {
-        "nombre": "Balanza de cocina 10k",
-        "imagen": "img/balanza.jpeg",
-        "precio": 8900,
-        "categoria": "Otros"
-    },
-    {
-        "nombre": "Alicate con lupa",
-        "imagen": "img/cortau.png",
-        "precio": 2300,
-        "categoria": "Otros"
-    },
-    {
-        "nombre": "Bombillas (Pack x6 unidades)",
-        "imagen": "img/bombillas.png",
-        "precio": 9500,
-        "categoria": "Otros"
     },
     {
         "nombre": "Combo (12 productos)",
@@ -611,5 +61,561 @@
                 "precio": 6900
             }
         ]
+    },
+    {
+        "nombre": "Gomitas Ojos (30u)",
+        "imagen": "img/ojos.webp",
+        "precio": 9400,
+        "categoria": "Gomitas blandas"
+    },
+    {
+        "nombre": "Gomitas Frutillas (30u)",
+        "imagen": "img/frutilla.webp",
+        "precio": 9400,
+        "categoria": "Gomitas blandas"
+    },
+    {
+        "nombre": "Gomitas Nemo (30u)",
+        "imagen": "img/nemo.webp",
+        "precio": 9400,
+        "categoria": "Gomitas blandas"
+    },
+    {
+        "nombre": "Gomitas Dinos (30u)",
+        "imagen": "img/gomitasdinos.webp",
+        "precio": 9400,
+        "categoria": "Gomitas blandas"
+    },
+    {
+        "nombre": "Gomitas Calabaza (30u)",
+        "imagen": "img/calabaza.webp",
+        "precio": 9400,
+        "categoria": "Gomitas blandas"
+    },
+    {
+        "nombre": "Gomitas de Boca nuevo (30u)",
+        "imagen": "img/Boca.png",
+        "precio": 9400,
+        "categoria": "Gomitas blandas"
+    },
+    {
+        "nombre": "Gomitas de Boca (30u)",
+        "imagen": "img/boca.jpg",
+        "precio": 9000,
+        "categoria": "Gomitas blandas",
+        "video": "img/videoboca.mp4"
+    },
+    {
+        "nombre": "Gomitas de River (30u)",
+        "imagen": "img/river.jpg",
+        "precio": 9000,
+        "categoria": "Gomitas blandas"
+    },
+    {
+        "nombre": "Gomitas de River nuevo (30u)",
+        "imagen": "img/River.png",
+        "precio": 9400,
+        "categoria": "Gomitas blandas"
+    },
+    {
+        "nombre": "Gomitas Macarron (30u)",
+        "imagen": "img/macarron.webp",
+        "precio": 9400,
+        "categoria": "Gomitas blandas"
+    },
+    {
+        "nombre": "Gomitas Oreo (30u)",
+        "imagen": "img/gomitasoreo.webp",
+        "precio": 9400,
+        "categoria": "Gomitas blandas"
+    },
+    {
+        "nombre": "Gomita Helado (30u)",
+        "imagen": "img/helado.webp",
+        "precio": 10500,
+        "categoria": "Gomitas blandas"
+    },
+    {
+        "nombre": "Gomitas Astronauta (30u)",
+        "imagen": "img/astronauta.webp",
+        "precio": 9400,
+        "categoria": "Gomitas blandas"
+    },
+    {
+        "nombre": "Gomitas Yummy Dientes 500g",
+        "imagen": "img/yummydientes.webp",
+        "precio": 8500,
+        "categoria": "Gomitas 500g"
+    },
+    {
+        "nombre": "Gomitas RiCo Más 500g",
+        "imagen": "img/ricomas.webp",
+        "precio": 6900,
+        "categoria": "Gomitas 500g"
+    },
+    {
+        "nombre": "Chupetines masticables Baby Dolls ácidos (40u)",
+        "imagen": "img/babydoll_acido.webp",
+        "precio": 6999,
+        "categoria": "Chupetines"
+    },
+    {
+        "nombre": "Chupetines masticables Baby Dolls Monsters",
+        "imagen": "img/babydollmonsters.webp",
+        "precio": 6999,
+        "categoria": "Chupetines"
+    },
+    {
+        "nombre": " Chupetines Sugus Terroríficos 384 G",
+        "imagen": "img/sugusterror.jpg",
+        "precio": 5800,
+        "categoria": "Chupetines"
+    },
+    {
+        "nombre": "Chupetines Halloween (30u)",
+        "imagen": "img/Halloween.webp",
+        "precio": 10900,
+        "categoria": "Chupetines"
+    },
+    {
+        "nombre": "Chupetines con Led Oreo (30u)",
+        "imagen": "img/oreoled.webp",
+        "precio": 12900,
+        "categoria": "Chupetines"
+    },
+    {
+        "nombre": "Boom Lollipop Chupetin Explosivo Frutilla Y Arándano",
+        "imagen": "img/openboomchupetin.webp",
+        "precio": 950,
+        "categoria": "Chupetines"
+    },
+    {
+        "nombre": "Chupetines Hongos (30u)",
+        "imagen": "img/hongos.webp",
+        "precio": 10900,
+        "categoria": "Chupetines"
+    },
+    {
+        "nombre": "Chupetines Pirulin Monster (30u)",
+        "imagen": "img/piruletas.webp",
+        "precio": 10900,
+        "categoria": "Chupetines"
+    },
+    {
+        "nombre": "Chupetines Heladitos (30u)",
+        "imagen": "img/chupetinhelado.webp",
+        "precio": 10900,
+        "categoria": "Chupetines"
+    },
+    {
+        "nombre": "Chupetines Silbato 📣 Simpsons (20u)",
+        "imagen": "img/silbato.webp",
+        "precio": 10800,
+        "categoria": "Chupetines"
+    },
+    {
+        "nombre": "Chupetines con led Mc Donalds (30u)",
+        "imagen": "img/mc.webp",
+        "precio": 12900,
+        "categoria": "Chupetines"
+    },
+    {
+        "nombre": "Chupetines Donas con led (30u)",
+        "imagen": "img/donaled1.webp",
+        "precio": 12900,
+        "categoria": "Chupetines"
+    },
+    {
+        "nombre": "Chupetines Kuromy con led (30u)",
+        "imagen": "img/kuromyled1.webp",
+        "precio": 12900,
+        "categoria": "Chupetines"
+    },
+    {
+        "nombre": "Chupetines Maradona con led (30u)",
+        "imagen": "img/maradonaled1.png",
+        "precio": 10900,
+        "categoria": "Chupetines"
+    },
+    {
+        "nombre": "Chupetines Merlina (30u)",
+        "imagen": "img/merlina4.webp",
+        "precio": 12500,
+        "categoria": "Chupetines"
+    },
+    {
+        "nombre": "Chupetines Pelotitas (50u)",
+        "imagen": "img/pelotitas.webp",
+        "precio": 5500,
+        "categoria": "Chupetines"
+    },
+    {
+        "nombre": "Chupetines Pelotitas Pinta Lengua (50u)",
+        "imagen": "img/pelotitaspintalengua.webp",
+        "precio": 5900,
+        "categoria": "Chupetines"
+    },
+    {
+        "nombre": "Chupetines con led Capibara (30u)",
+        "imagen": "img/capiled.webp",
+        "precio": 12900,
+        "categoria": "Chupetines"
+    },
+    {
+        "nombre": "Chupetines con led Unicornio (30u)",
+        "imagen": "img/unicornioled1.webp",
+        "precio": 12900,
+        "categoria": "Chupetines"
+    },
+    {
+        "nombre": "Botellitas con chicles (30u)",
+        "imagen": "img/botellitas.webp",
+        "precio": 12900,
+        "categoria": "Chicles"
+    },
+    {
+        "nombre": "Chicles Barbie (30u)",
+        "imagen": "img/barbie.webp",
+        "precio": 12000,
+        "categoria": "Chicles"
+    },
+    {
+        "nombre": "Latitas con chicles (30 latitas)",
+        "imagen": "img/latas.webp",
+        "precio": 14900,
+        "categoria": "Chicles"
+    },
+    {
+        "nombre": " Chicles WhatsApp Selección Caja x20, 5 chicles cada uno",
+        "imagen": "img/chicleseleccion.webp",
+        "precio": 8500,
+        "categoria": "Chicles"
+    },
+    {
+        "nombre": "Chicle Fierita Globo sabor Frutilla (95u)",
+        "imagen": "img/recargadofrutilla.webp",
+        "precio": 7900,
+        "categoria": "Chicles"
+    },
+    {
+        "nombre": "Chicle Fierita Globo sabor Menta (95u)",
+        "imagen": "img/globomenta.webp",
+        "precio": 7900,
+        "categoria": "Chicles"
+    },
+    {
+        "nombre": "Chicle Fierita Recargado Mundial (50u)",
+        "imagen": "img/fieritarecargadomundial.webp",
+        "precio": 7900,
+        "categoria": "Chicles"
+    },
+    {
+        "nombre": "Chicle Fierita Recargado - Menta (50u)",
+        "imagen": "img/recargadomenta.webp",
+        "precio": 6900,
+        "categoria": "Chicles"
+    },
+    {
+        "nombre": "Chicle Fierita Recargado - Frutilla (50u)",
+        "imagen": "img/fieritarecargadofrutilla.webp",
+        "precio": 6900,
+        "categoria": "Chicles"
+    },
+    {
+        "nombre": "Chicle Fierita Recargado - Tutti Frutti (50u)",
+        "imagen": "img/fieritarecargado.webp",
+        "precio": 6900,
+        "categoria": "Chicles"
+    },
+    {
+        "nombre": "Chicles Rellenos TNT Súper Ácido (40u)",
+        "imagen": "img/tntrellenos.webp",
+        "precio": 7900,
+        "categoria": "Chicles"
+    },
+    {
+        "nombre": "Smack Bar (30u)",
+        "imagen": "img/smackbar30.webp",
+        "precio": 9500,
+        "categoria": "Chocolates"
+    },
+    {
+        "nombre": "Chocolates Surtido Especial Arcor 223g",
+        "imagen": "img/surtidoespecial.webp",
+        "precio": 8500,
+        "categoria": "Chocolates"
+    },
+    {
+        "nombre": "Bocaditos Bel (50u)",
+        "imagen": "img/bombones_surtidos.webp",
+        "precio": 9500,
+        "categoria": "Chocolates"
+    },
+    {
+        "nombre": "Caja Bocaditos Bel (20u)",
+        "imagen": "img/cajabel.webp",
+        "precio": 6900,
+        "categoria": "Chocolates"
+    },
+    {
+        "nombre": "Nutello (30u)",
+        "imagen": "img/nutello.webp",
+        "precio": 12500,
+        "categoria": "Chocolates",
+        "categoriasAdicionales": [
+            "Galletitas"
+        ]
+    },
+    {
+        "nombre": "Mielcitas (50u)",
+        "imagen": "img/mielcitass.webp",
+        "precio": 5500,
+        "categoria": "Caramelos"
+    },
+    {
+        "nombre": "OPEN CANDY caramelo en polvo explosivo sabor frutilla",
+        "imagen": "img/openboomfrutilla.png",
+        "precio": 690,
+        "categoria": "Caramelos"
+    },
+    {
+        "nombre": "Caramelos Super Acidos Lipo (454 g)",
+        "imagen": "img/superacidos.webp",
+        "precio": 6300,
+        "categoria": "Caramelos"
+    },
+    {
+        "nombre": "Caramelos masticables Fierita Granjero (100u)",
+        "imagen": "img/fieritagranjero.webp",
+        "precio": 4500,
+        "categoria": "Caramelos"
+    },
+    {
+        "nombre": "Caramelos masticables Yum Yum bolsa 300 g",
+        "imagen": "img/yumyum.webp",
+        "precio": 4500,
+        "categoria": "Caramelos"
+    },
+    {
+        "nombre": "Pastillitas Frutales Fanty (30u)",
+        "imagen": "img/pastillitas.webp",
+        "precio": 11800,
+        "categoria": "Pastillitas"
+    },
+    {
+        "nombre": "Pastillitas Lucky (385 g)",
+        "imagen": "img/jucky.webp",
+        "precio": 5800,
+        "categoria": "Pastillitas"
+    },
+    {
+        "nombre": "Pastillas Alka sabor Menta (12u)",
+        "imagen": "img/alkamenta.webp",
+        "precio": 6900,
+        "categoria": "Pastillitas"
+    },
+    {
+        "nombre": "Pastillas Alka sabor Cherry Mentol (12u)",
+        "imagen": "img/alkacherry.webp",
+        "precio": 6900,
+        "categoria": "Pastillitas"
+    },
+    {
+        "nombre": "Pastillas D.R.F Sabor Menta (12u)",
+        "imagen": "img/drfmenta.webp",
+        "precio": 6200,
+        "categoria": "Pastillitas"
+    },
+    {
+        "nombre": "Pastillas Freegells Menta (12u)",
+        "imagen": "img/freegells_menta.webp",
+        "precio": 5900,
+        "categoria": "Pastillitas"
+    },
+    {
+        "nombre": "Caramelos Halls Menta-Lyptus (12u)",
+        "imagen": "img/hallsverde.webp",
+        "precio": 9900,
+        "categoria": "Pastillitas"
+    },
+    {
+        "nombre": "Caramelos Halls Extra Strong (12u)",
+        "imagen": "img/hallsnegras.avif",
+        "precio": 9900,
+        "categoria": "Pastillitas"
+    },
+    {
+        "nombre": " Pastillas BULL DOG TUTTI FRUTTI 30g (Pack x3 unidades)",
+        "imagen": "img/30tuti.png",
+        "precio": 2500,
+        "categoria": "Pastillitas"
+    },
+    {
+        "nombre": " Pastillas BULL DOG MIX 30g (Pack x3 unidades)",
+        "imagen": "img/mix30.webp",
+        "precio": 2500,
+        "categoria": "Pastillitas"
+    },
+    {
+        "nombre": "Cars con pastillitas (30u)",
+        "imagen": "img/cars.webp",
+        "precio": 13800,
+        "categoria": "Pastillitas"
+    },
+    {
+        "nombre": "Trompetas con pastillitas (30u)",
+        "imagen": "img/trompeta.webp",
+        "precio": 13800,
+        "categoria": "Pastillitas"
+    },
+    {
+        "nombre": "Camiseta Pinball con pastillitas (30u)",
+        "imagen": "img/r11.webp",
+        "precio": 13800,
+        "categoria": "Pastillitas"
+    },
+    {
+        "nombre": "Riquito Alfajor Simple DDL (10u)",
+        "imagen": "img/riquitosimple.webp",
+        "precio": 2900,
+        "categoria": "Alfajores"
+    },
+    {
+        "nombre": "Alfajor Guaymallén Simple Blanco (10u)",
+        "imagen": "img/guaysimpleblanco.webp",
+        "precio": 4900,
+        "categoria": "Alfajores"
+    },
+    {
+        "nombre": "Alfajor Guaymallén Simple Negro (10u)",
+        "imagen": "img/guaysimplenegro.webp",
+        "precio": 4900,
+        "categoria": "Alfajores"
+    },
+    {
+        "nombre": "Cucuruchos Helado Chocolate (30u)",
+        "imagen": "img/cucuruchochocolate.webp",
+        "precio": 14900,
+        "categoria": "Galletitas"
+    },
+    {
+        "nombre": "Cucuruchos Helado Frutilla (30u)",
+        "imagen": "img/cucuruchohelado.webp",
+        "precio": 14900,
+        "categoria": "Galletitas"
+    },
+    {
+        "nombre": "Oblita de Frutilla (48u)",
+        "imagen": "img/oblitafrutilla.webp",
+        "precio": 7500,
+        "categoria": "Galletitas"
+    },
+    {
+        "nombre": "Oblita de DDL (48u)",
+        "imagen": "img/oblita_ddl.webp",
+        "precio": 7500,
+        "categoria": "Galletitas"
+    },
+    {
+        "nombre": "Huevos Sorpresa Dinos  (30u)",
+        "imagen": "img/sorpresadino.webp",
+        "precio": 14500,
+        "categoria": "Huevos sorpresa"
+    },
+    {
+        "nombre": "Alcancí­a Pollito Rojo (con 12 gelatinas en su interior)",
+        "imagen": "img/pollito.webp",
+        "precio": 6900,
+        "categoria": "Alcancias"
+    },
+    {
+        "nombre": "Alcancí­a Pollito Amarillo (con 12 gelatinas en su interior)",
+        "imagen": "img/pollitoamarillo.webp",
+        "precio": 6900,
+        "categoria": "Alcancias"
+    },
+    {
+        "nombre": "Turrón Misky (10u)",
+        "imagen": "img/turronmisky.webp",
+        "precio": 3500,
+        "categoria": "Turrones"
+    },
+    {
+        "nombre": "Luces Navideñas Blancas (100 luces)",
+        "imagen": "img/lucesblancas.webp",
+        "precio": 5500,
+        "categoria": "Navidad"
+    },
+    {
+        "nombre": "Luces Navideñas Multicolor (100 luces)",
+        "imagen": "img/lucesmulti.webp",
+        "precio": 5500,
+        "categoria": "Navidad"
+    },
+    {
+        "nombre": "Guirnalda LED Daewo Burbuja Cálida (20 luces)",
+        "imagen": "img/burbujacalida.webp",
+        "precio": 6500,
+        "categoria": "Navidad"
+    },
+    {
+        "nombre": "Jugo Naranju congelar en sachet 3 sabores surtidos x30",
+        "imagen": "img/naranju.webp",
+        "precio": 7500,
+        "categoria": "Otros"
+    },
+    {
+        "nombre": "Bombuchas (100u)",
+        "imagen": "img/bombulla.webp",
+        "precio": 1900,
+        "categoria": "Otros"
+    },
+    {
+        "nombre": "Cubo Magico",
+        "imagen": "img/cubo.png",
+        "precio": 1800,
+        "categoria": "Otros"
+    },
+    {
+        "nombre": "Rompecabezas Plastico 6*7cm",
+        "imagen": "img/rompecabezas.webp",
+        "precio": 1200,
+        "categoria": "Otros"
+    },
+    {
+        "nombre": "Set Canasta Chica De Agujas De Coser - 19 Agujas Y Enebrador",
+        "imagen": "img/aguja1.webp",
+        "precio": 1300,
+        "categoria": "Otros"
+    },
+    {
+        "nombre": "Balanza de cocina 10k",
+        "imagen": "img/balanza.jpeg",
+        "precio": 8900,
+        "categoria": "Otros"
+    },
+    {
+        "nombre": "Alicate con lupa",
+        "imagen": "img/cortau.png",
+        "precio": 2300,
+        "categoria": "Otros"
+    },
+    {
+        "nombre": "Bombillas (Pack x6 unidades)",
+        "imagen": "img/bombillas.png",
+        "precio": 9500,
+        "categoria": "Otros"
+    },
+    {
+        "nombre": "Botellitas con chicles  30 unidades por pack, caja x10 packs",
+        "imagen": "img/botellitas.webp",
+        "precio": 112000,
+        "categoria": "Bultos cerrados"
+    },
+    {
+        "nombre": "Chupetines con led Unicornio  30 unidades por pack, caja x10 packs",
+        "imagen": "img/unicornioled1.webp",
+        "precio": 105000,
+        "categoria": "Bultos cerrados"
     }
 ]
