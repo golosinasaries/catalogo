@@ -106,12 +106,6 @@
         "video": "img/videoboca.mp4"
     },
     {
-        "nombre": "Gomitas de River (30u)",
-        "imagen": "img/river.jpg",
-        "precio": 9000,
-        "categoria": "Gomitas blandas"
-    },
-    {
         "nombre": "Gomitas de River nuevo (30u)",
         "imagen": "img/River.png",
         "precio": 9400,

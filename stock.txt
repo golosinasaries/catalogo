@@ -147,6 +147,12 @@
         ]
     },
      {
+        "nombre": "Gomitas de River (30u)",
+        "imagen": "img/river.jpg",
+        "precio": 9000,
+        "categoria": "Gomitas blandas"
+    },
+     {
         "nombre": "Librito para pintar K-pop + 6 colores",
         "imagen": "img/librito4.webp",
         "precio": 1900,
