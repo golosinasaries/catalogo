@@ -146,6 +146,12 @@
             "Galletitas"
         ]
     },
+    {
+        "nombre": "Chupetines masticables Baby Dolls Monsters",
+        "imagen": "img/babydollmonsters.webp",
+        "precio": 6999,
+        "categoria": "Chupetines"
+    },
      {
         "nombre": "Gomitas de River (30u)",
         "imagen": "img/river.jpg",
