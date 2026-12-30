@@ -352,15 +352,6 @@
         "categoria": "Chocolates"
     },
     {
-        "nombre": "Nutello (30u)",
-        "imagen": "img/nutello.webp",
-        "precio": 12500,
-        "categoria": "Chocolates",
-        "categoriasAdicionales": [
-            "Galletitas"
-        ]
-    },
-    {
         "nombre": "Mielcitas (50u)",
         "imagen": "img/mielcitass.webp",
         "precio": 5500,

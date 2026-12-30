@@ -137,6 +137,15 @@
         "precio": 1000,
         "categoria": "Cotillón"
     },
+    {
+        "nombre": "Nutello (30u)",
+        "imagen": "img/nutello.webp",
+        "precio": 12500,
+        "categoria": "Chocolates",
+        "categoriasAdicionales": [
+            "Galletitas"
+        ]
+    },
      {
         "nombre": "Librito para pintar K-pop + 6 colores",
         "imagen": "img/librito4.webp",
