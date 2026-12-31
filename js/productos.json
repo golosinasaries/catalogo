@@ -490,6 +490,24 @@
         "categoria": "Galletitas"
     },
     {
+        "nombre": "Obleas largas de Frutilla x 100 grs (pack de 3 paquetes)",
+        "imagen": "img/obleitafrutilla.png",
+        "precio": 2800,
+        "categoria": "Galletitas"
+    },
+     {
+        "nombre": "Obleas largas de Chocolate x 100 grs (pack de 3 paquetes)",
+        "imagen": "img/obleitachocolate.png",
+        "precio": 2800,
+        "categoria": "Galletitas"
+    },
+     {
+        "nombre": "Obleas largas de Vainilla x 100 grs (pack de 3 paquetes)",
+        "imagen": "img/obleitavainilla.png",
+        "precio": 2800,
+        "categoria": "Galletitas"
+    },
+    {
         "nombre": "Huevos Sorpresa Dinos  (30u)",
         "imagen": "img/sorpresadino.webp",
         "precio": 14500,
